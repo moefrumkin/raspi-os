@@ -1,0 +1,3 @@
+[submodule "moss"]
+	path = moss
+	url = git@github.com:moefrumkin/moss-checker.git

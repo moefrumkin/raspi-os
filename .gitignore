@@ -33,3 +33,6 @@ programs/build
 *.bin
 
 dump
+
+_build
+*.exe
